@@ -1,0 +1,21 @@
+{
+    "num_boards": 7,
+    "num_servers": 1,
+    "wireless_ratio": 1.0,
+    "episodes": 2000,
+    "max_steps": 1000,
+    "time_step": 5.0,
+    "initial_task_count": 5,
+    "task_arrival_rate": [
+        0,
+        1.5
+    ],
+    "task_allocation_interval": 1,
+    "alpha_delay": 1.0,
+    "alpha_energy": 0.5,
+    "base_reward_factor": 20,
+    "base_reward_const": 50,
+    "load_penalty_factor": 5,
+    "render_interval": 100,
+    "save_path": "saved_models/exp_multiseed_s123"
+}
